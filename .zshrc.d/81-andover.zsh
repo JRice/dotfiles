@@ -6,6 +6,7 @@ alias amp="cd ~/code/amplify"
 # Common commands:
 alias rs="bundle exec rspec"
 alias vici="vim .github/workflows/ci.yml"
+alias whoson="pushd /Users/jrice/code/ && ./show_active_ips.rb && popd"
 
 # Set up a local server on port 5000 (OSX can't do concurrency):
 alias rserv="WEB_CONCURRENCY=0 bin/rails server -p 5000"
