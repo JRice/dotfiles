@@ -15,6 +15,9 @@ alias rserv="WEB_CONCURRENCY=0 bin/rails server -p 5000"
 alias ampdburl="heroku config:get DATABASE_URL -a andovermath"
 alias ecdburl="heroku config:get DATABASE_URL -a academycompass"
 
+# Edit credentials, which needs vars:
+alias edcred="APP_HOST=x.test SUPPORT_EMAIL=s@x.test ADMIN_EMAIL=a@x.test EDITOR=nvim bin/rails credentials:edit --environment staging"
+
 # Consoles!
 alias rcec="ec && echo 'PRODUCTION!' && heroku run rails console -a academycompass"
 alias rcecs="ec && heroku run rails console -a educompass-staging"
