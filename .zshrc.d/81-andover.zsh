@@ -44,9 +44,9 @@ alias maintoffec="heroku maintenance:off --app academycompass"
 alias releasesec="heroku releases --app academycompass"
 alias rollbackec="heroku rollback --app academycompass" # You should probably specify a version
 
-gpsb() {
+sbr() {
   if [[ -z "$1" ]]; then
-    echo "usage: gpsb <branch> [extra git push args, e.g. --force]" >&2
+    echo "usage: sbr <branch> [extra git push args, e.g. --force]" >&2
     return 1
   fi
   git fetch origin && git push staging "origin/${1}:refs/heads/main" "${@:2}"
